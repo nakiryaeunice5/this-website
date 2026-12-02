@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Order | Hajji Kamadi Grilled Chicken</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero small">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="top">
+      <a class="logo" href="index.html">Hajji Kamadi</a>
+      <nav aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html" aria-current="page">Order</a><a href="delivery.html">Delivery</a><a href="contact.html">Contact</a></nav>
+    </div>
+    <h1>Place your order</h1>
+    <p>Choose what you want, tell us where to bring it, and send. We’ll confirm your total and delivery time.</p>
+  </div>
+</header>
+
+<main>
+<section class="order">
+  <div class="wrap">
+    <form id="orderForm" novalidate>
+      <div id="orderItems"></div>
+      <div class="total"><span>Items total</span><span id="orderTotal">UGX 0</span></div>
+      <p class="note">Delivery fee is added when we confirm your order.</p>
+      <div class="fields">
+        <div><label for="fName">Your name</label><input id="fName" autocomplete="name" required></div>
+        <div><label for="fPhone">Phone number</label><input id="fPhone" type="tel" autocomplete="tel" required></div>
+        <div class="full"><label for="fAddr">Delivery address or landmark</label><input id="fAddr" autocomplete="street-address" required></div>
+        <div><label for="fPay">Payment</label><select id="fPay"><option>Cash on delivery</option><option>Mobile money on delivery</option></select></div>
+        <div><label for="fNote">Notes (optional)</label><input id="fNote" placeholder="Extra spicy, no salad..."></div>
+      </div>
+      <button class="btn wa send" type="submit">Send my order</button>
+      <p class="msg" id="orderMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">&copy; 2026 Hajji Kamadi Grilled Chicken &middot; Wandegeya Market, South Wing &middot; <a href="tel:+256756102711">0756 102711</a> &middot; <a href="tel:+256781342511">0781 342511</a></div></footer>
+
+<a class="btn float wa" data-msg="Hello Hajji Kamadi Grilled Chicken, I would like to place an order." href="#" aria-label="Order on WhatsApp">Order on WhatsApp</a>
+
+<script src="script.js"></script>
+</body>
+</html>
