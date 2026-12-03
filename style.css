@@ -19,7 +19,7 @@ a{color:inherit}
 .wrap{max-width:960px;margin:0 auto;padding:0 22px}
 
 /* hero: grill marks */
-.hero{color:#FFF1D6;position:relative;overflow:hidden;padding:28px 0 72px;
+.hero{color:#9c8d80;position:relative;overflow:hidden;padding:28px 0 72px;
   background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.04) 46px 60px),linear-gradient(135deg,#2A1A14 0%,#5A1C10 60%,#8E2412 120%)}
 .hero .wrap{position:relative;z-index:1}
 .hero p{color:#F0DDC2}
@@ -234,3 +234,40 @@ body:not(.home) .fields textarea{background:#FFFAF0}
 .orow .thumb{width:120px;height:90px;border-radius:12px}
 @media (max-width:560px){.orow{gap:10px}.orow .thumb{width:80px;height:60px}.stepper button{width:36px;height:36px}}
 @media (max-width:400px){.orow .thumb{width:64px;height:48px}.orow .thumb svg{width:22px;height:22px}}
+
+/* menu tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.tab{font:600 17px Figtree,system-ui,sans-serif;color:var(--text);background:transparent;border:2px solid var(--line);border-radius:999px;padding:11px 24px;cursor:pointer}
+.tab:hover{border-color:var(--chili)}
+.tab[aria-selected="true"]{background:var(--chili);border-color:var(--chili);color:#fff}
+@media (max-width:560px){.tab{flex:1;padding:11px 12px;font-size:16px}}
+
+/* background slideshow (replaces the GIF) */
+.hero .bg,.page-bg{background:none}
+.home .hero .bg{display:none}
+.slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease}
+.slide.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.hero .bg,.page-bg{display:block}.home .hero .bg{display:none}.slide{transition:none}}
+
+/* clearer text over the photo slideshow */
+.hero{color:#FFF1D6}
+.hero h1,.logo,.top nav a{text-shadow:0 2px 14px rgba(0,0,0,.65)}
+.hero p{text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.page-bg::after{background:linear-gradient(180deg,rgba(27,18,14,.5),rgba(27,18,14,.78))}
+
+/* social logo buttons */
+.social a.icon{width:54px;height:54px;padding:0;display:inline-flex;align-items:center;justify-content:center;font-size:24px;line-height:1;transition:transform .15s}
+.social a.icon:hover{transform:translateY(-3px)}
+.social a[data-brand="tiktok"]:hover{background:#000;color:#fff}
+.social a[data-brand="facebook"]:hover{background:#1877F2;color:#fff}
+.social a[data-brand="youtube"]:hover{background:#FF0000;color:#fff}
+.social a[data-brand="x"]:hover{background:#fff;color:#000}
+.social a[data-brand="instagram"]:hover{background:linear-gradient(45deg,#F9CE34,#EE2A7B 55%,#6228D7);color:#fff}
+.social a[data-brand="snapchat"]:hover{background:#FFFC00;color:#000}
+
+/* gallery video */
+.gitem{position:relative}
+.gitem video{display:block;width:100%;height:auto}
+.gitem .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(200,50,30,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;padding-left:5px;box-shadow:0 4px 16px rgba(0,0,0,.4);pointer-events:none;transition:transform .2s}
+.gitem:hover .play{transform:translate(-50%,-50%) scale(1.1)}
+.lb video{max-width:100%;max-height:100%;border-radius:10px;background:#000}
